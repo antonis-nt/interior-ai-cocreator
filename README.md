@@ -7,6 +7,16 @@ A co-creative AI interior design system developed to compare two different AI-as
 
 The main research question is whether iterative human–AI co-creation increases users' perceived control, ownership, collaboration, and satisfaction compared with a one-shot AI redesign.
 
+## Live Application
+
+The application is available online:
+
+[AI Interior Design Co-Creator](https://your-app.streamlit.app)
+
+Users can try both the one-shot and co-creative
+interior design workflows without installing the
+application locally.
+
 ## Project Overview
 
 Participants complete two interior design tasks using two different living-room images.
